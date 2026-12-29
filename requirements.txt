@@ -1,0 +1,21 @@
+# PyTorch with CUDA 12.6 (already present in base Python 3.10; install manually if setting up fresh):
+# pip install torch torchvision --index-url https://download.pytorch.org/whl/cu126
+
+faster-whisper>=1.1.0
+transformers>=4.51.0,<5.0.0
+sentencepiece>=0.2.0
+sacremoses>=0.1.1
+accelerate>=0.34.0
+sentence-transformers>=3.0.0
+faiss-cpu>=1.8.0
+indictranstoolkit>=1.0.0
+imageio-ffmpeg>=0.5.1
+pydantic>=2.7.0
+pydantic-settings>=2.3.0
+python-dotenv>=1.0.1
+scikit-learn>=1.5.0
+streamlit>=1.45.0
+pytest>=8.0.0
+yt-dlp>=2024.12.0
+fpdf2>=2.8.0
+sounddevice>=0.5.0

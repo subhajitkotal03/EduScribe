@@ -1,0 +1,68 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.pyd
+.mypy_cache/
+.ruff_cache/
+
+# Packaging / build
+build/
+dist/
+*.egg-info/
+
+# Testing & coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Runtime data, checkpoints, DB & vector indexes
+data/
+*.db
+*.sqlite
+*.sqlite3
+*.index
+*.npy
+*.jsonl
+*.tmp
+*.bak
+*.log
+
+# Local model / Hugging Face caches
+.cache/
+hf_cache/
+models/
+
+# Sample & temporary media files
+samples/*.mp4
+samples/*.mp3
+samples/*.wav
+samples/*.m4a
+samples/*.m4v
+samples/*.mkv
+samples/*.webm
+samples/*.mov
+samples/*.ogg
+samples/*.flac
+
+# IDE & OS files
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+Desktop.ini
